@@ -41,9 +41,7 @@ public class SametAnaz : Developer
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=cs,java,ts,js,nextjs,docker,supabase,mysql&perline=8" alt="tech stack" />
   </a>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/n8n-Workflow%20Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-</p>
+  <br/></p>
 
 ---
 
