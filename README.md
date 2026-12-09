@@ -61,20 +61,6 @@ public class SametAnaz : Developer
 ##  GitHub Stats
 
 <p align="center">
-  <img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
-</p>
-
-<p align="center">
-  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
-  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
-</p>
-
-<p align="center">
-  <img width="49%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
-  <img width="49%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=SametAnaz&theme=tokyonight&hide_border=true&background=0d1117&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" />
 </p>
 
