@@ -2,7 +2,7 @@
 I'm currently studying.<br>
 
 
-## 🌐 Socials:
+## Socials:
 [![Website](https://img.shields.io/badge/Website-www.sametanaz.com-0A0A0A?style=for-the-badge&logo=Google-chrome&logoColor=white)](https://www.sametanaz.com)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/forgedforg) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/samet-anaz-995349291) 
@@ -11,16 +11,16 @@ I'm currently studying.<br>
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sametanaz.tr@gmail.com)
 
 
-# 💻 Tech Stack:
+# Tech Stack:
  ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)  ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Supabase](https://shields.io/badge/supabase-black?logo=supabase&style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![TypeScript](https://shields.io/badge/TypeScript-3178C6?logo=TypeScript&logoColor=FFF&style=flat-square) ![JavaScript](https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square)  ![N8N](https://img.shields.io/badge/n8n-Workflows-orange?style=for-the-badge&logo=n8n) 
-# 📊 GitHub Stats:
+# GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=SametAnaz&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=SametAnaz&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=SametAnaz&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ![](https://komarev.com/ghpvc/?username=SametAnaz&base=1000&color=blueviolet)
-## 🏆 GitHub Trophies
+
 ![](https://github-profile-trophy.vercel.app/?username=SametAnaz&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4)
 
 
